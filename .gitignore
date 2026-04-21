@@ -1,0 +1,48 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+
+# Build/Dist
+/dist/
+/build/
+*.zip
+
+# Dependencies (if using npm/node)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+npm-debug.log*
+
+# Development
+.env.local
+.env.development.local
+
+# WordPress (if applicable)
+wp-config.php
+wp-content/uploads/
+wp-content/plugins/
+wp-content/themes/*
+!wp-content/themes/africa-web3/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Caches
+.cache/
+.eslintcache

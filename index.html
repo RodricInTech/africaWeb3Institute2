@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Africa Web3 Institute - Shaping Africa's Web3 Future</title>
+    <meta
+      name="description"
+      content="Pan-African public policy and educational think tank advancing blockchain innovation through research, regulation, education, and ecosystem building."
+    />
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="assets/css/design-system.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="navbar__container">
+          <a href="#" class="navbar__logo"
+            >Africa <span class="navbar__logo-abbr">Web3</span></a
+          >
+
+          <button
+            class="navbar__toggle"
+            id="navToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span class="navbar__toggle-line"></span>
+            <span class="navbar__toggle-line"></span>
+            <span class="navbar__toggle-line"></span>
+          </button>
+
+          <ul class="navbar__menu" id="navMenu">
+            <li><a href="#home" class="navbar__link">Home</a></li>
+            <li><a href="#about" class="navbar__link">About</a></li>
+            <li><a href="#programs" class="navbar__link">Programs</a></li>
+            <li>
+              <a href="#publications" class="navbar__link">Publications</a>
+            </li>
+            <li><a href="#events" class="navbar__link">Events</a></li>
+            <li><a href="#community" class="navbar__link">Community</a></li>
+            <li><a href="#contact" class="navbar__link">Contact</a></li>
+            <li class="navbar__cta">
+              <button
+                class="btn btn--primary btn--sm"
+                onclick="
+                  document
+                    .getElementById('community')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Join the Community
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+    <section class="section--hero" id="home">
+      <div class="container">
+        <div class="hero">
+          <div class="hero__content">
+            <h1 class="hero__headline">
+              Shaping Africa's Web3 Policy, Education & Digital Future
+            </h1>
+
+            <p class="hero__subheading">
+              Africa Web3 Institute is a pan-African public policy and
+              educational think tank advancing blockchain innovation through
+              research, regulation, education, and ecosystem building.
+            </p>
+
+            <div class="hero__ctas">
+              <button
+                class="btn btn--primary"
+                onclick="
+                  document
+                    .getElementById('publications')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Explore Our Research
+              </button>
+              <button
+                class="btn btn--secondary"
+                onclick="
+                  document
+                    .getElementById('community')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Join the Community
+              </button>
+              <button
+                class="btn btn--ghost"
+                onclick="
+                  document
+                    .getElementById('contact')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Partner With Us
+              </button>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <span class="hero__visual-text">Web3 Network</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       TRUST STRIP / WHO WE ARE INTRO
+       ============================================================ -->
+    <section class="trust-strip">
+      <div class="container">
+        <div class="trust-strip__grid">
+          <div class="trust-strip__item">
+            <div class="trust-strip__label">Our Focus</div>
+            <div class="trust-strip__value">Pan-African</div>
+          </div>
+          <div class="trust-strip__item">
+            <div class="trust-strip__label">Core Missions</div>
+            <div class="trust-strip__value">4 Pillars</div>
+          </div>
+          <div class="trust-strip__item">
+            <div class="trust-strip__label">Research-Led</div>
+            <div class="trust-strip__value">Evidence-Based</div>
+          </div>
+          <div class="trust-strip__item">
+            <div class="trust-strip__label">Communities</div>
+            <div class="trust-strip__value">Regional + Global</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       WHO WE ARE
+       ============================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-two-col">
+          <div class="section-two-col__heading">
+            <h3 class="section-two-col__title">Who We Are</h3>
+          </div>
+          <div class="section-two-col__body">
+            <p>
+              <strong
+                >Africa Web3 Institute (AWI) sits at the intersection of
+                technology, policy, and society.</strong
+              >
+              We translate complex emerging technologies into clear policy
+              insights, practical education, and actionable frameworks for
+              Africa's digital economy.
+            </p>
+            <p>
+              From regulators to builders, from classrooms to cabinet rooms — we
+              shape conversations that matter.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       WHAT WE DO - 4 PILLARS
+       ============================================================ -->
+    <section class="section section--light-bg">
+      <div class="container">
+        <div class="card-section__header">
+          <h2 class="card-section__title">What We Do</h2>
+          <p class="card-section__subtitle">
+            Policy. Research. Education. Incubation.
+          </p>
+        </div>
+
+        <div class="grid grid--4 card-grid">
+          <div class="card card--no-border">
+            <div class="card__icon">🔏</div>
+            <h3 class="card__title">Policy</h3>
+            <p class="card__description">
+              We advise governments and institutions on digital asset policy
+            </p>
+          </div>
+
+          <div class="card card--no-border">
+            <div class="card__icon">🎓</div>
+            <h3 class="card__title">Education</h3>
+            <p class="card__description">
+              We educate stakeholders across Africa's Web3 ecosystem
+            </p>
+          </div>
+
+          <div class="card card--no-border">
+            <div class="card__icon">📊</div>
+            <h3 class="card__title">Research</h3>
+            <p class="card__description">
+              We publish research that informs regulation and innovation
+            </p>
+          </div>
+
+          <div class="card card--no-border">
+            <div class="card__icon">🚀</div>
+            <h3 class="card__title">Incubation</h3>
+            <p class="card__description">
+              We incubate ideas and startups building Africa-first solutions
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       WHY AFRICA - NARRATIVE
+       ============================================================ -->
+    <section class="section">
+      <div class="container section--narrow">
+        <div class="centered-section">
+          <h2 class="centered-section__title">
+            Africa is not catching up — it is building forward.
+          </h2>
+          <p class="centered-section__body">
+            Web3 presents a once-in-a-generation opportunity to redesign
+            financial systems, governance models, and digital ownership on
+            African terms.
+          </p>
+          <p class="centered-section__body">
+            <strong
+              >We exist to ensure Africa leads responsibly, inclusively, and
+              intelligently.</strong
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       PROGRAMS PREVIEW
+       ============================================================ -->
+    <section class="section section--light-bg" id="programs">
+      <div class="container">
+        <div class="card-section__header">
+          <h2 class="card-section__title">Our Programs & Initiatives</h2>
+        </div>
+
+        <div class="grid grid--3 card-grid">
+          <div class="card">
+            <h3 class="card__title">Policy & Regulation</h3>
+            <p class="card__description">
+              Regulatory analysis, advisory services, and stakeholder engagement
+              on digital assets, CBDCs, DeFi, and blockchain governance.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">Education & Capacity Building</h3>
+            <p class="card__description">
+              Learning programs for policymakers, developers, and entrepreneurs
+              through workshops, fellowships, and executive education.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card__title">Startup Incubation</h3>
+            <p class="card__description">
+              Supporting Africa-based Web3 startups with policy navigation,
+              ecosystem connections, and investor engagement.
+            </p>
+          </div>
+        </div>
+
+        <div class="card-section__cta">
+          <a href="#" class="card-section__cta-link">
+            Explore All Programs
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       PUBLICATIONS PREVIEW
+       ============================================================ -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="card-section__header">
+          <h2 class="card-section__title">Publications & Research</h2>
+          <p class="card-section__subtitle">
+            Open, accessible research informing decision-making across Africa's
+            Web3 ecosystem
+          </p>
+        </div>
+
+        <div class="publications-list">
+          <div class="publication-item">
+            <p class="publication-item__meta">Quarterly Report</p>
+            <h3 class="publication-item__title">State of Web3 Africa</h3>
+            <p class="publication-item__description">
+              Comprehensive analysis of Web3 adoption, regulatory developments,
+              and emerging opportunities across the African continent.
+            </p>
+            <a href="#" class="publication-item__link">Download Report →</a>
+          </div>
+
+          <div class="publication-item">
+            <p class="publication-item__meta">Index & Analysis</p>
+            <h3 class="publication-item__title">Africa Web3 Policy Index</h3>
+            <p class="publication-item__description">
+              Benchmarking regulatory frameworks and policy readiness across
+              African nations for blockchain innovation.
+            </p>
+            <a href="#" class="publication-item__link">View Index →</a>
+          </div>
+
+          <div class="publication-item">
+            <p class="publication-item__meta">Country Reports</p>
+            <h3 class="publication-item__title">
+              Country Regulatory Landscape Reports
+            </h3>
+            <p class="publication-item__description">
+              In-depth analysis of digital asset regulation, compliance
+              frameworks, and policy opportunities in key African markets.
+            </p>
+            <a href="#" class="publication-item__link">Browse Reports →</a>
+          </div>
+        </div>
+
+        <div class="card-section__cta" style="margin-top: var(--space-2xl)">
+          <a href="#" class="card-section__cta-link">
+            View All Publications
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       EVENTS PREVIEW
+       ============================================================ -->
+    <section class="section section--light-bg" id="events">
+      <div class="container">
+        <div class="card-section__header">
+          <h2 class="card-section__title">
+            Conversations That Shape the Future
+          </h2>
+          <p class="card-section__subtitle">
+            Webinars, workshops, policy roundtables, and summits bringing
+            together thinkers and builders
+          </p>
+        </div>
+
+        <div class="grid grid--3 card-grid">
+          <div class="card">
+            <p
+              class="card__meta"
+              style="
+                font-size: 0.85rem;
+                color: var(--color-text-light);
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+                margin-bottom: var(--space-sm);
+              "
+            >
+              Webinar
+            </p>
+            <h3 class="card__title">Regulatory Roundtable: CBDCs in Africa</h3>
+            <p class="card__description">
+              An in-depth conversation with central bank officials and fintech
+              leaders on central bank digital currency developments.
+            </p>
+          </div>
+
+          <div class="card">
+            <p
+              class="card__meta"
+              style="
+                font-size: 0.85rem;
+                color: var(--color-text-light);
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+                margin-bottom: var(--space-sm);
+              "
+            >
+              Workshop
+            </p>
+            <h3 class="card__title">Building Compliant Web3 Solutions</h3>
+            <p class="card__description">
+              Technical workshop for developers and founders on regulatory
+              compliance and policy considerations in Web3 development.
+            </p>
+          </div>
+
+          <div class="card">
+            <p
+              class="card__meta"
+              style="
+                font-size: 0.85rem;
+                color: var(--color-text-light);
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+                margin-bottom: var(--space-sm);
+              "
+            >
+              Hackathon
+            </p>
+            <h3 class="card__title">Africa Web3 Innovation Challenge</h3>
+            <p class="card__description">
+              Showcase for Africa-based Web3 startups with mentorship from
+              policymakers, technologists, and investors.
+            </p>
+          </div>
+        </div>
+
+        <div class="card-section__cta">
+          <a href="#" class="card-section__cta-link">
+            View All Events
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       COMMUNITY & MEMBERSHIP
+       ============================================================ -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="community-section">
+          <div class="community-section__content">
+            <h2>Join the Movement</h2>
+            <p class="community-section__text">
+              AWI is a community of researchers, policymakers, developers,
+              students, journalists, and entrepreneurs shaping Africa's digital
+              future.
+            </p>
+            <p class="community-section__text">
+              Get involved as a research contributor, fellow, partner
+              organization, or community member.
+            </p>
+            <div class="community-actions">
+              <button
+                class="btn btn--primary"
+                onclick="
+                  this.parentElement.scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Join as Member
+              </button>
+              <button class="btn btn--secondary">Apply as Fellow</button>
+              <button class="btn btn--ghost">Become a Partner</button>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <form class="community-form">
+              <h3
+                style="
+                  margin-bottom: var(--space-lg);
+                  color: var(--color-primary-blue);
+                "
+              >
+                Get Started
+              </h3>
+
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  class="form-input"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-input"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="role">Role / Interest</label>
+                <select id="role" class="form-select" required>
+                  <option value="">Select your role...</option>
+                  <option value="researcher">Researcher</option>
+                  <option value="policymaker">Policymaker / Regulator</option>
+                  <option value="developer">Developer / Builder</option>
+                  <option value="entrepreneur">Entrepreneur</option>
+                  <option value="journalist">Journalist / Media</option>
+                  <option value="student">Student</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">How can we help?</label>
+                <textarea
+                  id="message"
+                  class="form-textarea"
+                  placeholder="Tell us about your interests or how you'd like to get involved..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group form-group__submit">
+                <button
+                  type="submit"
+                  class="btn btn--primary"
+                  style="width: 100%"
+                >
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       FINAL CTA SECTION
+       ============================================================ -->
+    <section class="section section--light-bg">
+      <div class="container">
+        <div class="final-cta">
+          <h2 class="final-cta__title">
+            Build with us. Shape policy. Define the future.
+          </h2>
+          <div class="final-cta__ctas">
+            <button
+              class="btn btn--primary"
+              onclick="
+                document
+                  .getElementById('community')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Join the Community
+            </button>
+            <button
+              class="btn btn--secondary"
+              onclick="
+                document
+                  .getElementById('contact')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Partner With Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="text-center" style="max-width: 700px; margin: 0 auto">
+          <h2 style="margin-bottom: var(--space-lg)">Work With Us</h2>
+          <p
+            style="
+              font-size: 1.05rem;
+              line-height: 1.8;
+              color: var(--color-text-dark);
+              margin-bottom: var(--space-2xl);
+            "
+          >
+            We welcome collaboration with governments, development
+            organizations, academic institutions, media, civil society, and
+            private sector partners.
+          </p>
+          <div
+            style="
+              background-color: var(--color-bg-white);
+              padding: var(--space-2xl);
+              border-radius: var(--radius-lg);
+              border: 1px solid var(--color-border-light);
+            "
+          >
+            <p style="font-size: 1.1rem; margin-bottom: var(--space-md)">
+              📧 <strong>Partnerships & Inquiries</strong>
+            </p>
+            <p
+              style="
+                font-size: 1.1rem;
+                color: var(--color-accent-gold);
+                font-weight: 600;
+              "
+            >
+              info@africaweb3institute.org
+            </p>
+            <p
+              style="
+                font-size: 0.95rem;
+                color: var(--color-text-light);
+                margin-top: var(--space-md);
+              "
+            >
+              For partnerships, research inquiries, or media requests
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+    <footer>
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__column">
+            <h4>Africa Web3 Institute</h4>
+            <p class="footer__description">
+              A pan-African public policy and educational think tank advancing
+              blockchain innovation through research, regulation, education, and
+              ecosystem building.
+            </p>
+          </div>
+
+          <div class="footer__column">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#programs">Programs</a></li>
+              <li><a href="#publications">Publications</a></li>
+              <li><a href="#events">Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="#programs">Policy & Regulation</a></li>
+              <li><a href="#programs">Education & Training</a></li>
+              <li><a href="#programs">Research</a></li>
+              <li><a href="#programs">Startup Incubation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="mailto:info@africaweb3institute.org">Email</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Discord</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>
+            &copy; 2026 Africa Web3 Institute. All rights reserved. |
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
