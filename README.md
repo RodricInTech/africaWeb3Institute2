@@ -263,13 +263,6 @@ Key tags already included:
 - No duplicate H1s
 - Internal linking via `#` anchors
 
-**Additional Recommendations:**
-- Add Open Graph tags (og:title, og:image, etc.)
-- Add Schema.org JSON-LD for organization
-- Generate sitemap.xml
-- Add robots.txt
-
----
 
 ## 🛠️ Customization Guide
 
@@ -298,35 +291,7 @@ Key tags already included:
 
 Connect to Mailchimp, HubSpot, or custom API — see Form Handling section above.
 
-### Change Content
 
-All text is editable in `index.html` — no build process required.
-
----
-
-## 🚢 Deployment
-
-### **Option A: GitHub Pages**
-```bash
-git init
-git add .
-git commit -m "Initial homepage"
-git push origin main
-```
-→ Enable Pages in repo settings → `https://yourname.github.io/`
-
-### **Option B: WordPress Hosting**
-1. Install WordPress
-2. Use theme with custom CSS/JS
-3. Elementor is optional (use for page builder)
-
-### **Option C: Static Hosting**
-- Netlify: Drag & drop `africa-web3-institute/` folder
-- Vercel: Connect GitHub repo
-- AWS S3 + CloudFront
-- Firebase Hosting
-
----
 
 ## 📞 Contact & Support
 
@@ -358,17 +323,3 @@ africa-web3-institute/
 ```
 
 ---
-
-## 🎓 Learning Resources
-
-- [Web Fonts Best Practices](https://web.dev/fonts/)
-- [Responsive Design Guide](https://web.dev/responsive-web-design-basics/)
-- [CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/custom-properties)
-- [Elementor Documentation](https://docs.elementor.com/)
-- [WordPress Theme Development](https://developer.wordpress.org/themes/)
-
----
-
-**Built with ❤️ for Africa Web3 Institute**
-
-*Last Updated: April 2024 | Version 1.0*
